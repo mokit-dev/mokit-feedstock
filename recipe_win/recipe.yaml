@@ -16,7 +16,7 @@ package:
 
 source:
   - git: https://gitlab.com/jxzou/mokit
-    rev: 7eabfc9ae175125e9be89cfdfe995a9d8f44dc96
+    rev: 83275efdb694593fd6fc244ac589b833c02ac165
     #branch: "master"
 
 build:
